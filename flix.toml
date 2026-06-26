@@ -1,0 +1,6 @@
+[package]
+name        = "game_parlour"
+description = "June 2026 Flix Hackathon"
+version     = "0.1.0"
+flix        = "0.74.0"
+authors     = ["Jeanne Coschieri"]

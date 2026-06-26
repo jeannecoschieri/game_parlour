@@ -1,4 +1,4 @@
-# Small Games
+# Game Parlour
 
 A small collection of terminal games written in [Flix](https://flix.dev), made during the June 2026 Flix Hackathon.
 
